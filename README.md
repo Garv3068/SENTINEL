@@ -1020,14 +1020,6 @@ anything sensitive, contact a maintainer privately before opening a public issue
 tool-name shadowing) · a runtime guard that pins tool-server descriptions per session · a multi-model sandbox matrix ·
 proposing `AGENTS.lock` as an open specification.
 
-## Built by
-
-<table>
-  <tr>
-    <td align="center"><a href="https://github.com/kambojmayan-png"><img src="https://github.com/kambojmayan-png.png?size=120" width="72" alt="Mayan Kamboj"><br><b>Mayan Kamboj</b></a></td>
-    <td align="center"><a href="https://github.com/GarvitAgrawal04"><img src="https://github.com/GarvitAgrawal04.png?size=120" width="72" alt="Garvit Agrawal"><br><b>Garvit Agrawal</b></a></td>
-  </tr>
-</table>
 
 **License.** [Apache-2.0](LICENSE). Copyright 2026
 see [`NOTICE`](NOTICE). Security reports: [`SECURITY.md`](SECURITY.md).
