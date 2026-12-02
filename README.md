@@ -1029,8 +1029,8 @@ proposing `AGENTS.lock` as an open specification.
   </tr>
 </table>
 
-**License.** [Apache-2.0](LICENSE). Copyright 2026 [Mayan Kamboj](https://github.com/kambojmayan-png) and
-[Garvit Agrawal](https://github.com/GarvitAgrawal04); see [`NOTICE`](NOTICE). Security reports: [`SECURITY.md`](SECURITY.md).
+**License.** [Apache-2.0](LICENSE). Copyright 2026
+see [`NOTICE`](NOTICE). Security reports: [`SECURITY.md`](SECURITY.md).
 
 **Acknowledgements.** The benign-twin testing idea is borrowed from wormhole-guard. Incident research by Pillar Security,
 Socket, StepSecurity, OpenSourceMalware, Datadog Security Labs, Elastic Security Labs, Microsoft Threat Intelligence, Snyk,
